@@ -91,6 +91,8 @@ scripts/ – Helper scripts to start/stop the ELK stack.
 
 packetbeat_test.json – Sample Packetbeat data for testing ingestion.
 
+
+
 Log Sources
 
 This platform is designed to ingest and correlate multiple security-relevant data sources:
@@ -128,34 +130,35 @@ A host or container running ClamAV whose logs are forwarded to Logstash
 How to Run
 
 From the project root:
-
+```
 # Build and start the ELK stack
 docker compose up --build
-
+```
 If docker compose is not available on your system, try:
-
+```
 docker-compose up --build
-
+```
 To stop the stack:
-
+```
 docker compose down
 # or
 docker-compose down
-
+```
 Or use the helper scripts (if you are on a Unix-like environment):
-
+```
 ./scripts/start_elk.sh
 ./scripts/stop_elk.sh
-
+```
 
 Accessing Kibana
 
 Once the containers are up:
 
 Open your browser and navigate to:
+```
 http://localhost:5601
- (or the host/port configured in docker-compose.yml).
-
+(or the host/port configured in docker-compose.yml).
+```
 From there you can:
 
 Explore indices created from Winlogbeat, Packetbeat, and ClamAV logs.
