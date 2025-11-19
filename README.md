@@ -72,7 +72,7 @@ Final Year Project: an ELK Stack–based security monitoring platform for centra
 ├── elasticsearch.yml
 ├── logstash.conf
 └── packetbeat_test.json
-
+```
 Key files and folders:
 
 docker-compose.yml – Orchestrates Elasticsearch, Logstash, and Kibana containers.
