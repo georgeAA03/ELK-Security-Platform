@@ -1,0 +1,30 @@
+backups/
+tests/
+docs/
+_safety_backup_*/
+*.zip
+*.tgz
+
+# Logs
+*.log
+logs/
+test.log
+
+# GeoIP database
+geolite/
+
+# Beats / binaries you can re-download
+winlogbeat-9.2.0-windows-x86_64/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python things (if you have any)
+__pycache__/
+*.pyc
+.env
+venv/
+env/

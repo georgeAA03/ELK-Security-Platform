@@ -1,0 +1,20 @@
+[
+  {
+    "@timestamp": "2025-11-06T22:30:00.000Z",
+    "beat": { "name": "packetbeat", "hostname": "TestPC", "version": "7.10.0" },
+    "event": { "type": "dns", "category": "network_traffic", "action": "query" },
+    "dns": { "question": "example.com", "type": "A" },
+    "source": { "ip": "192.168.0.199", "port": 56789 },
+    "destination": { "ip": "8.8.8.8", "port": 53 },
+    "network": { "transport": "udp" }
+  },
+  {
+    "@timestamp": "2025-11-06T22:31:00.000Z",
+    "beat": { "name": "packetbeat", "hostname": "TestPC", "version": "7.10.0" },
+    "event": { "type": "http", "category": "network_traffic", "action": "request" },
+    "http": { "request": "GET /index.html", "response_code": 200 },
+    "source": { "ip": "192.168.0.199", "port": 56790 },
+    "destination": { "ip": "93.184.216.34", "port": 80 },
+    "network": { "transport": "tcp" }
+  }
+]

@@ -1,32 +1,49 @@
-version: '3'
 services:
   elasticsearch:
-    image: elasticsearch:7.10.0
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.10.0
     environment:
       - discovery.type=single-node
     ports:
       - "9200:9200"
     networks:
       - elk
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+      - ./elasticsearch/config:/usr/share/elasticsearch/config
 
   logstash:
-    image: logstash:7.10.0
+    build:
+      context: .
+      dockerfile: Dockerfile.logstash
     ports:
       - "5044:5044"
     networks:
       - elk
     depends_on:
       - elasticsearch
+    environment:
+      - VT_API_KEY=2b210661ec6f0677d717230433c81024f5bacc52c746cce0d14b7197c5fa0e95
+    volumes:
+      - ./logstash-pipelines:/usr/share/logstash/pipeline
+      - ./logstash-config:/usr/share/logstash/config
+      - ./geolite:/usr/share/GeoIP
 
   kibana:
-    image: kibana:7.10.0
+    image: docker.elastic.co/kibana/kibana:7.10.0
     ports:
       - "5601:5601"
     networks:
       - elk
     depends_on:
       - elasticsearch
+    volumes:
+      - kibdata:/usr/share/kibana/data
+      - ./kibana-config:/usr/share/kibana/config
 
 networks:
   elk:
     driver: bridge
+
+volumes:
+  esdata:
+  kibdata:

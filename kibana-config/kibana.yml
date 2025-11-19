@@ -1,0 +1,9 @@
+# Default Kibana configuration for Docker
+
+server.name: kibana
+server.host: "0.0.0.0"
+
+elasticsearch.hosts: ["http://elasticsearch:9200"]
+
+# For Kibana 7.10 use the xpack-prefixed key
+xpack.monitoring.ui.container.elasticsearch.enabled: true

@@ -1,0 +1,4 @@
+FROM docker.elastic.co/logstash/logstash:7.10.0
+
+# install the http filter plugin so VT works
+RUN /usr/share/logstash/bin/logstash-plugin install logstash-filter-http
