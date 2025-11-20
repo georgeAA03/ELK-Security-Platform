@@ -2,19 +2,12 @@ backups/
 tests/
 docs/
 _safety_backup_*/
-*.zip
 *.tgz
 
 # Logs
-*.log
 logs/
-test.log
 
-# GeoIP database
-geolite/
-
-# Beats / binaries you can re-download
-winlogbeat-9.2.0-windows-x86_64/
+backup/
 
 # OS / editor cruft
 .DS_Store
@@ -28,3 +21,7 @@ __pycache__/
 .env
 venv/
 env/
+
+winlogbeat.exe
+packetbeat.exe
+Geolite2-City.mmdb

@@ -1,0 +1,2 @@
+{"winlog":{"event_id":1001,"message":"Hello ELK Test"}}
+{"winlog":{"event_id":1002,"message":"Another test log"}}

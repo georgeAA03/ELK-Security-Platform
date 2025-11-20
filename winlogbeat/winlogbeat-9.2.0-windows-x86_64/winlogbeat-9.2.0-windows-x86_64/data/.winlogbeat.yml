@@ -1,0 +1,30 @@
+update_time: 2025-10-31T14:17:39.7631731Z
+event_logs:
+- name: Application
+  record_number: 10859
+  timestamp: 2025-10-31T14:10:12.2138527Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='Application' RecordId='10859'
+    IsCurrent='true'/>\r\n</BookmarkList>"
+- name: Microsoft-Windows-PowerShell/Operational
+  record_number: 25106
+  timestamp: 2025-10-31T12:43:48.7024793Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='Microsoft-Windows-PowerShell/Operational'
+    RecordId='25106' IsCurrent='true'/>\r\n</BookmarkList>"
+- name: Microsoft-Windows-Sysmon/Operational
+  record_number: 5278232
+  timestamp: 2025-10-31T14:04:52.6655797Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='Microsoft-Windows-Sysmon/Operational'
+    RecordId='5278232' IsCurrent='true'/>\r\n</BookmarkList>"
+- name: Security
+  record_number: 323289
+  timestamp: 2025-10-31T14:13:42.5267997Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='Security' RecordId='323289' IsCurrent='true'/>\r\n</BookmarkList>"
+- name: System
+  record_number: 9718
+  timestamp: 2025-10-31T14:04:35.6971023Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='System' RecordId='9718' IsCurrent='true'/>\r\n</BookmarkList>"
+- name: Windows PowerShell
+  record_number: 20485
+  timestamp: 2025-10-31T14:13:46.960214Z
+  bookmark: "<BookmarkList>\r\n  <Bookmark Channel='Windows PowerShell' RecordId='20485'
+    IsCurrent='true'/>\r\n</BookmarkList>"
