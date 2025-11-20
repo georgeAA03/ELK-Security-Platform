@@ -24,4 +24,3 @@ env/
 
 winlogbeat.exe
 packetbeat.exe
-Geolite2-City.mmdb
